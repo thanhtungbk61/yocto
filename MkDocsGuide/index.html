@@ -1,0 +1,2153 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Personal offline documentation">
+      
+      
+        <meta name="author" content="Your Name">
+      
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../template/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>MkDocs Guide - My Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../css/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#mkdocs-guide-build-and-deploy-your-documentation" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="My Docs" class="md-header__button md-logo" aria-label="My Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            My Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              MkDocs Guide
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="My Docs" class="md-nav__button md-logo" aria-label="My Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    My Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MkDocs Guide
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MkDocs Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-is-mkdocs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is MkDocs?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-mkdocs-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How MkDocs Works
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How MkDocs Works">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Workflow
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#local-setup-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local Setup &amp; Testing
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Local Setup &amp; Testing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-install-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Install Dependencies
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-start-local-development-server" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Start Local Development Server
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-build-for-production" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Build for Production
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#understanding-your-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Understanding Your Configuration
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Understanding Your Configuration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#key-parts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Parts:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#writing-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Writing Documentation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Writing Documentation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#file-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        File Structure
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#basic-markdown" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic Markdown
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#deployment-to-github-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deployment to GitHub Pages
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Deployment to GitHub Pages">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#automatic-deployment-what-you-have" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Automatic Deployment (What You Have)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-it-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How It Works
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#manual-deployment-from-your-machine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manual Deployment (From Your Machine)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#view-your-deployed-site" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        View Your Deployed Site
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-workflows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Workflows
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Common Workflows">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-add-a-new-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Add a New Page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-add-a-new-section-with-nested-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Add a New Section with Nested Pages
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-test-before-publishing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Test Before Publishing
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Troubleshooting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#command-not-found-mkdocs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Command not found: mkdocs"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#changes-not-showing-locally" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changes not showing locally?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#build-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Build errors?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deploy-not-working" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deploy not working?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quick-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quick Reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-for-your-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips for Your Setup
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next Steps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../template/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Template
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Principle
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Principle
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Principle/foundation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    foundation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Principle/Principle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Principle
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BSP Learning
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    BSP Learning
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/GOAL/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap Goal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/Path/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learning Path
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Yocto UDM Course
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Yocto UDM Course
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/YoctoUDM/day01_embedded_linux_and_yocto_intro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 01 — Embedded Linux and Yocto Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/YoctoUDM/day02_yocto_terminology_and_build_dir/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 02 — Yocto Terminology and Build Directory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/YoctoUDM/day03_beaglebone_black_and_booting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 03 — BeagleBone Black and Booting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/YoctoUDM/day04_yocto_releases_and_meta_ti/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 04 — Yocto Releases and meta-ti BSP Layer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/YoctoUDM/day05_raspberry_pi_support/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 05 — Raspberry Pi Support
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/YoctoUDM/day06_bitbake_operators_and_layers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 06 — BitBake Operators and Layer Creation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/YoctoUDM/day07_image_customization_and_features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 07 — Image Customization and Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/YoctoUDM/day08_recipe_fundamentals_and_c/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 08 — Recipe Fundamentals and C Programming
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/YoctoUDM/day09_build_logs_and_advanced_recipes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 09 — Build Logs and Advanced Recipes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/YoctoUDM/day10_git_integration_in_recipes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Day 10 — Git Integration in Recipes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project 1 — Build Linux Manually
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Project 1 — Build Linux Manually
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../BSP/Project1_BuildLinuxManually/source/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bootlin Resources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-is-mkdocs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is MkDocs?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-mkdocs-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How MkDocs Works
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How MkDocs Works">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Workflow
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#local-setup-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local Setup &amp; Testing
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Local Setup &amp; Testing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-install-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Install Dependencies
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-start-local-development-server" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Start Local Development Server
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-build-for-production" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Build for Production
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#understanding-your-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Understanding Your Configuration
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Understanding Your Configuration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#key-parts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Parts:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#writing-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Writing Documentation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Writing Documentation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#file-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        File Structure
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#basic-markdown" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic Markdown
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#deployment-to-github-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deployment to GitHub Pages
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Deployment to GitHub Pages">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#automatic-deployment-what-you-have" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Automatic Deployment (What You Have)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-it-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How It Works
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#manual-deployment-from-your-machine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manual Deployment (From Your Machine)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#view-your-deployed-site" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        View Your Deployed Site
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-workflows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Workflows
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Common Workflows">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-add-a-new-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Add a New Page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-add-a-new-section-with-nested-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Add a New Section with Nested Pages
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-test-before-publishing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Test Before Publishing
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Troubleshooting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#command-not-found-mkdocs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Command not found: mkdocs"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#changes-not-showing-locally" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changes not showing locally?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#build-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Build errors?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deploy-not-working" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deploy not working?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quick-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quick Reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-for-your-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips for Your Setup
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next Steps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<div><h1 id="mkdocs-guide-build-and-deploy-your-documentation">MkDocs Guide — Build and Deploy Your Documentation<a class="headerlink" href="#mkdocs-guide-build-and-deploy-your-documentation" title="Permanent link">¶</a></h1>
+<h2 id="what-is-mkdocs">What is MkDocs?<a class="headerlink" href="#what-is-mkdocs" title="Permanent link">¶</a></h2>
+<p>MkDocs is a <strong>static site generator</strong> specifically designed for building project documentation. It converts Markdown files into a beautiful, responsive HTML website.</p>
+<p><strong>Key features:</strong>
+- Write documentation in simple Markdown
+- Beautiful themes (you're using Material Design)
+- Fast local development server
+- One-command deployment to GitHub Pages
+- Full-text search built-in
+- Offline-friendly</p>
+<hr>
+<h2 id="how-mkdocs-works">How MkDocs Works<a class="headerlink" href="#how-mkdocs-works" title="Permanent link">¶</a></h2>
+<h3 id="the-workflow">The Workflow<a class="headerlink" href="#the-workflow" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code>Your Markdown Files (docs/*.md)
+           ↓
+      MkDocs Build Process
+           ↓
+      HTML/CSS/JS Website (site/)
+           ↓
+      GitHub Pages (or any web server)</code></pre>
+<p><strong>Step by step:</strong>
+1. You write content in Markdown files in the <code>docs/</code> folder
+2. MkDocs reads the configuration from <code>mkdocs.yml</code>
+3. MkDocs converts Markdown → HTML
+4. The result is a complete website ready to serve
+5. GitHub Actions automatically deploys it on every <code>push</code> to <code>main</code></p>
+<hr>
+<h2 id="local-setup-testing">Local Setup &amp; Testing<a class="headerlink" href="#local-setup-testing" title="Permanent link">¶</a></h2>
+<h3 id="1-install-dependencies">1. Install Dependencies<a class="headerlink" href="#1-install-dependencies" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code class="language-bash"># Install Python packages listed in requirements.txt
+pip install -r requirements.txt</code></pre>
+<p>Your <code>requirements.txt</code> currently has:
+</p><pre class="highlight"><code>mkdocs
+mkdocs-material
+mkdocs-pdf</code></pre>
+<h3 id="2-start-local-development-server">2. Start Local Development Server<a class="headerlink" href="#2-start-local-development-server" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code class="language-bash"># Run from the repo root directory
+mkdocs serve</code></pre>
+<p>You'll see output like:
+</p><pre class="highlight"><code>INFO     -  Building documentation...
+INFO     -  Cleaning site directory
+INFO     -  Documentation built in X seconds
+INFO     -  [XX:XX:XX] Watching paths for changes: ['docs', 'mkdocs.yml']
+INFO     -  [XX:XX:XX] Serving on http://127.0.0.1:8000/</code></pre>
+<p><strong>Open your browser:</strong> <code>http://localhost:8000</code></p>
+<p>The server <strong>auto-reloads</strong> when you edit Markdown files. Perfect for live editing!</p>
+<h3 id="3-build-for-production">3. Build for Production<a class="headerlink" href="#3-build-for-production" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code class="language-bash"># Generate the final HTML site
+mkdocs build</code></pre>
+<p>This creates a <code>site/</code> folder with all the static HTML files ready to deploy.</p>
+<hr>
+<h2 id="understanding-your-configuration">Understanding Your Configuration<a class="headerlink" href="#understanding-your-configuration" title="Permanent link">¶</a></h2>
+<p>Your <code>mkdocs.yml</code> file controls everything:</p>
+<pre class="highlight"><code class="language-yaml">site_name: My Docs                    # Website title
+site_description: Personal offline documentation
+site_author: Your Name
+
+theme:
+  name: material                      # Material Design theme
+  font: false                         # Offline-friendly (no Google Fonts)
+
+nav:                                  # Left sidebar navigation
+  - Home: index.md
+  - Yocto UDM:
+    - Day 01 — ...: Yocto/YoctoUDM/day01_...md
+    - Day 02 — ...: Yocto/YoctoUDM/day02_...md
+  - bootlin:
+    - source - bootlin: bootlin/source.md</code></pre>
+<h3 id="key-parts">Key Parts:<a class="headerlink" href="#key-parts" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>nav</code></td>
+<td>Defines the sidebar menu structure</td>
+</tr>
+<tr>
+<td><code>theme</code></td>
+<td>Styling and UI options</td>
+</tr>
+<tr>
+<td><code>markdown_extensions</code></td>
+<td>Enables Markdown features (tables, code highlighting, etc.)</td>
+</tr>
+<tr>
+<td><code>plugins</code></td>
+<td>Additional functionality (search, PDF export)</td>
+</tr>
+<tr>
+<td><code>watch</code></td>
+<td>Directories to monitor during development</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="writing-documentation">Writing Documentation<a class="headerlink" href="#writing-documentation" title="Permanent link">¶</a></h2>
+<h3 id="file-structure">File Structure<a class="headerlink" href="#file-structure" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code>docs/
+├── index.md                    # Homepage
+├── MkDocsGuide.md             # This file
+├── Yocto/
+│   └── YoctoUDM/
+│       ├── day01_...md
+│       ├── day02_...md
+│       └── ...
+├── bootlin/
+│   └── source.md
+└── Principle/
+    ├── foundation.md
+    └── Principle.md</code></pre>
+<h3 id="basic-markdown">Basic Markdown<a class="headerlink" href="#basic-markdown" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code class="language-markdown"># Heading 1 (Page Title)
+
+## Heading 2 (Section)
+
+### Heading 3 (Subsection)
+
+**Bold text** and *italic text*
+
+- Bullet list
+- Another item
+
+1. Numbered list
+2. Second item
+
+[Link text](https://example.com)
+
+```code block
+print("code")</code></pre>
+<table>
+<thead>
+<tr>
+<th>Column 1</th>
+<th>Column 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data</td>
+<td>Data</td>
+</tr>
+<tr>
+<td><pre class="highlight"><code>
+### Advanced Features (Enabled in Your Config)
+
+**Code highlighting:**
+```python
+def hello():
+    print("Hello, World!")</code></pre></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tables:</strong>
+| Feature | Supported |
+|---------|-----------|
+| Yes     | ✅        |</p>
+<p><strong>Admonitions (note boxes):</strong>
+</p><pre class="highlight"><code class="language-markdown">!!! note
+    This is a note box
+
+!!! warning
+    This is a warning
+
+!!! tip
+    This is helpful information</code></pre>
+<p><strong>Task lists:</strong>
+</p><pre class="highlight"><code class="language-markdown">- [x] Completed task
+- [ ] Todo item</code></pre>
+<hr>
+<h2 id="deployment-to-github-pages">Deployment to GitHub Pages<a class="headerlink" href="#deployment-to-github-pages" title="Permanent link">¶</a></h2>
+<h3 id="automatic-deployment-what-you-have">Automatic Deployment (What You Have)<a class="headerlink" href="#automatic-deployment-what-you-have" title="Permanent link">¶</a></h3>
+<p>Your <code>.github/workflows/deploy-docs.yml</code> automatically:</p>
+<ol>
+<li><strong>Triggers on:</strong> Push to <code>main</code> branch</li>
+<li><strong>Steps:</strong></li>
+<li>Checks out your code</li>
+<li>Sets up Python</li>
+<li>Installs dependencies (<code>pip install -r requirements.txt</code>)</li>
+<li>Builds and deploys with: <code>mkdocs gh-deploy --force</code></li>
+</ol>
+<h3 id="how-it-works">How It Works<a class="headerlink" href="#how-it-works" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code class="language-yaml">on:
+  push:
+    branches:
+      - main              # Runs when you push to main
+  workflow_dispatch       # Can also run manually from GitHub UI</code></pre>
+<h3 id="manual-deployment-from-your-machine">Manual Deployment (From Your Machine)<a class="headerlink" href="#manual-deployment-from-your-machine" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code class="language-bash"># Build and deploy to GitHub Pages in one command
+mkdocs gh-deploy --force</code></pre>
+<p>This:
+- Builds the site
+- Pushes it to the <code>gh-pages</code> branch
+- GitHub automatically serves it as a website</p>
+<h3 id="view-your-deployed-site">View Your Deployed Site<a class="headerlink" href="#view-your-deployed-site" title="Permanent link">¶</a></h3>
+<p>After deployment, your site is available at:
+</p><pre class="highlight"><code>https://&lt;your-github-username&gt;.github.io/&lt;repo-name&gt;</code></pre>
+<p>For you: <code>https://tunght18.github.io/allUserDoc/</code> (or whatever your repo name is)</p>
+<hr>
+<h2 id="common-workflows">Common Workflows<a class="headerlink" href="#common-workflows" title="Permanent link">¶</a></h2>
+<h3 id="1-add-a-new-page">1. Add a New Page<a class="headerlink" href="#1-add-a-new-page" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code class="language-bash"># 1. Create the markdown file
+touch docs/NewPage.md
+
+# 2. Edit it with content
+echo "# My New Page" &gt; docs/NewPage.md
+
+# 3. Add to mkdocs.yml nav section
+# (Edit mkdocs.yml and add: - New Page: NewPage.md)
+
+# 4. Test locally
+mkdocs serve
+
+# 5. Commit and push
+git add docs/NewPage.md mkdocs.yml
+git commit -m "Add new documentation page"
+git push origin main
+# GitHub Actions automatically deploys!</code></pre>
+<h3 id="2-add-a-new-section-with-nested-pages">2. Add a New Section with Nested Pages<a class="headerlink" href="#2-add-a-new-section-with-nested-pages" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code class="language-yaml">nav:
+  - Home: index.md
+  - My New Section:        # New section in sidebar
+    - Page 1: MySection/page1.md
+    - Page 2: MySection/page2.md</code></pre>
+<h3 id="3-test-before-publishing">3. Test Before Publishing<a class="headerlink" href="#3-test-before-publishing" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code class="language-bash"># Terminal 1: Start dev server
+mkdocs serve
+
+# Terminal 2: Edit files
+# Browser automatically updates!</code></pre>
+<hr>
+<h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">¶</a></h2>
+<h3 id="command-not-found-mkdocs">"Command not found: mkdocs"<a class="headerlink" href="#command-not-found-mkdocs" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code class="language-bash"># Install dependencies
+pip install -r requirements.txt</code></pre>
+<h3 id="changes-not-showing-locally">Changes not showing locally?<a class="headerlink" href="#changes-not-showing-locally" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code class="language-bash"># Stop mkdocs serve (Ctrl+C)
+# Restart it
+mkdocs serve</code></pre>
+<h3 id="build-errors">Build errors?<a class="headerlink" href="#build-errors" title="Permanent link">¶</a></h3>
+<pre class="highlight"><code class="language-bash"># Clean and rebuild
+rm -rf site/
+mkdocs build</code></pre>
+<h3 id="deploy-not-working">Deploy not working?<a class="headerlink" href="#deploy-not-working" title="Permanent link">¶</a></h3>
+<p>Check your GitHub repository settings:
+1. Go to <strong>Settings</strong> → <strong>Pages</strong>
+2. Select <strong>Source: Deploy from a branch</strong>
+3. Select <strong>Branch: gh-pages</strong> and <strong>/ (root)</strong>
+4. Ensure workflow has permissions to write (check <code>.github/workflows/deploy-docs.yml</code>)</p>
+<hr>
+<h2 id="quick-reference">Quick Reference<a class="headerlink" href="#quick-reference" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Install dependencies</td>
+<td><code>pip install -r requirements.txt</code></td>
+</tr>
+<tr>
+<td>Start dev server</td>
+<td><code>mkdocs serve</code></td>
+</tr>
+<tr>
+<td>Build HTML</td>
+<td><code>mkdocs build</code></td>
+</tr>
+<tr>
+<td>Deploy to GitHub Pages</td>
+<td><code>mkdocs gh-deploy --force</code></td>
+</tr>
+<tr>
+<td>Check help</td>
+<td><code>mkdocs --help</code></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="tips-for-your-setup">Tips for Your Setup<a class="headerlink" href="#tips-for-your-setup" title="Permanent link">¶</a></h2>
+<p>✅ <strong>Good practices:</strong>
+- Keep documentation close to your code
+- Commit <code>mkdocs.yml</code> and <code>docs/</code> folder to git
+- Use descriptive file names
+- Organize with folders for large projects
+- Add navigation entries for all pages</p>
+<p>✅ <strong>Your current setup:</strong>
+- Offline-friendly theme (no external font CDN)
+- Material Design provides excellent UX
+- PDF export capability included
+- Automatic search indexing
+- GitHub Pages deployment is free</p>
+<hr>
+<h2 id="next-steps">Next Steps<a class="headerlink" href="#next-steps" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Local testing:</strong> Run <code>mkdocs serve</code> and open <code>http://localhost:8000</code></li>
+<li><strong>Edit content:</strong> Modify Markdown files in <code>docs/</code></li>
+<li><strong>Add pages:</strong> Create new <code>.md</code> files and update <code>mkdocs.yml</code></li>
+<li><strong>Deploy:</strong> Push to <code>main</code> — GitHub Actions handles the rest!</li>
+<li><strong>Share:</strong> Get your deployed link from GitHub Pages settings</li>
+</ol>
+<hr>
+<h2 id="resources">Resources<a class="headerlink" href="#resources" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Official MkDocs:</strong> https://www.mkdocs.org</li>
+<li><strong>Material Theme:</strong> https://squidfunk.github.io/mkdocs-material</li>
+<li><strong>Markdown Guide:</strong> https://www.markdownguide.org</li>
+</ul></div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
