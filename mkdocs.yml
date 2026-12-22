@@ -53,6 +53,7 @@ theme:
 nav:
 
   - Home: index.md
+  - MkDocs Guide: MkDocsGuide.md
   - Template: template.md
   - Principle:
     - foundation: Principle/foundation.md
